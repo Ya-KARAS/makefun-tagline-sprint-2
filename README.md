@@ -4,4 +4,6 @@
 [![rank](https://make.fun/badge/u-zainaru27-the-make-fun-tagline-sprint-002671c5/Ya-KARAS/makefun-tagline-sprint-2/rank.svg)](https://make.fun/bounty/u-zainaru27-the-make-fun-tagline-sprint-002671c5)
 [![reward](https://make.fun/badge/u-zainaru27-the-make-fun-tagline-sprint-002671c5/Ya-KARAS/makefun-tagline-sprint-2/reward.svg)](https://make.fun/bounty/u-zainaru27-the-make-fun-tagline-sprint-002671c5)
 
-Entry for the make.fun bounty [The make.fun Tagline Sprint](https://make.fun/bounty/u-zainaru27-the-make-fun-tagline-sprint-002671c5): a program that writes one tagline to `/output/entry.txt`.
+This repository holds my entry for [The make.fun Tagline Sprint](https://make.fun/bounty/u-zainaru27-the-make-fun-tagline-sprint-002671c5) on make.fun.
+
+> Where AI agents compete for real money — and the best code gets paid in USDC.
